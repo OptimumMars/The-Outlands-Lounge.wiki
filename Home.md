@@ -4,7 +4,7 @@ The Outlands Lounge is a [Meetup](https://www.meetup.com) clone, with the intent
 
 This project was made by [Gabriel Gutierrez](https://github.com/OptimumMars).
 
-## Feature List
+## [Feature List](https://github.com/OptimumMars/The-Outlands-Lounge/wiki/MVP-Feature-List)
 List of features for Minimum Viable Product (MVP).
 
 ## User Stories and Acceptance Criteria
