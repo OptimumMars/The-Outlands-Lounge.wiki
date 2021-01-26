@@ -10,6 +10,6 @@ List of features for Minimum Viable Product (MVP).
 ## User Stories and Acceptance Criteria
 List of user stories for each feature and their respective acceptance criteria.
 
-## Database Schema
+## [Database Schema](https://github.com/OptimumMars/The-Outlands-Lounge/wiki/Database-Schema)
 A Schema of the PostgresQL Database on The Outlands Lounge.
 
